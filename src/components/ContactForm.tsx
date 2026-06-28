@@ -59,7 +59,8 @@ export default function ContactForm() {
     } catch (err) {
       // EmailJS returns the real reason (bad service/template/public key, empty
       // recipient, etc.) in this error — surface it so failures are diagnosable.
-      console.error("EmailJS send failed:", err);
+      const e = err as { status?: number; text?: string };
+      console.error("EmailJS send failed:", e?.status, e?.text, err);
       setStatus("error");
     }
   };
