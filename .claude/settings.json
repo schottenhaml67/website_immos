@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 30 '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --headless --disable-gpu --hide-scrollbars --window-size=1440,1100 --virtual-time-budget=2500 --screenshot=/tmp/v_leistungen.png 'http://localhost:3001/#leistungen')",
+      "Bash(pkill -f \"Google Chrome\")",
+      "Bash(lsof -nP -iTCP:3001 -sTCP:LISTEN)",
+      "Bash(pkill -9 -f \"next dev\")",
+      "Bash(pkill -9 -f \"Google Chrome\")",
+      "Bash(kill -9 1725)",
+      "Bash(lsof -nP -iTCP:3002 -sTCP:LISTEN)",
+      "Bash(PORT=3002 npm run start)",
+      "Bash(sips -g pixelHeight /tmp/c_leist.png)",
+      "Bash(pkill -9 -f \"next-server\")",
+      "Bash(pkill -9 -f \"npm run start\")",
+      "Bash(pkill -9 -f \"next start\")",
+      "Bash(awk 'NR>1{print $2}')",
+      "Bash(xargs -r kill -9)",
+      "Bash(node -e \"const v=process.version; console.log\\('node',v\\)\")",
+      "Bash(sips --help)",
+      "Bash(sips -c 525 595 --cropOffset 1250 1860 flypage-2.png --out __TRACKED_VAR__/wohnen.jpg)",
+      "Bash(sips -g pixelWidth __TRACKED_VAR__/wohnen.jpg)",
+      "Bash(curl -s --max-time 8 -o /dev/null -w \"server: %{http_code}\\\\n\" http://localhost:3002/)",
+      "Bash(curl -s --max-time 8 -o /dev/null -w \"impressum: %{http_code}\\\\n\" http://localhost:3002/impressum)",
+      "Bash(curl -s --max-time 8 -o /dev/null -w \"datenschutz: %{http_code}\\\\n\" http://localhost:3002/datenschutz)"
+    ],
+    "additionalDirectories": [
+      "/tmp",
+      "/private/tmp"
+    ]
+  }
+}
