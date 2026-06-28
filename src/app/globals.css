@@ -36,6 +36,8 @@ html {
 
 body {
   @apply antialiased bg-white text-navy-900;
+  /* Safety net against accidental horizontal overflow on mobile */
+  overflow-x: hidden;
 }
 
 /* Section anchors clear the fixed navbar */

@@ -405,7 +405,7 @@ export default function Home() {
       <section id="kontakt" className="bg-navy-900">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:py-24">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
-            <FadeIn>
+            <FadeIn className="min-w-0">
               <SectionHeading
                 eyebrow="Kontakt"
                 title="Kontaktieren Sie uns unverbindlich."
@@ -464,7 +464,7 @@ export default function Home() {
                     <span className="block text-xs uppercase tracking-widest text-navy-300">
                       E-Mail
                     </span>
-                    <span className="block truncate text-base font-semibold text-white">
+                    <span className="block break-all text-base font-semibold text-white">
                       {site.email}
                     </span>
                   </span>
@@ -486,7 +486,7 @@ export default function Home() {
               </div>
             </FadeIn>
 
-            <FadeIn delay={150}>
+            <FadeIn delay={150} className="min-w-0">
               <div className="rounded-2xl bg-white p-7 shadow-2xl sm:p-9">
                 <h3 className="font-display text-2xl font-semibold text-navy-900">
                   Kontaktformular
