@@ -56,7 +56,10 @@ export default function ContactForm() {
 
       setStatus("sent");
       setFormData({ name: "", phone: "", email: "", message: "" });
-    } catch {
+    } catch (err) {
+      // EmailJS returns the real reason (bad service/template/public key, empty
+      // recipient, etc.) in this error — surface it so failures are diagnosable.
+      console.error("EmailJS send failed:", err);
       setStatus("error");
     }
   };
