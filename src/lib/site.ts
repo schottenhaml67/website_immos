@@ -1,7 +1,7 @@
 // Central place for business / contact details used across the site.
 export const site = {
-  name: "Eigentümer- & Immobilienservice Starnberg",
-  shortName: "Immobilienservice Starnberg",
+  name: "Haus & Wert",
+  shortName: "Haus & Wert",
   owner: "Severin Schottenhaml",
   phone: "+49 176 84116426",
   phoneHref: "tel:+4917684116426",
@@ -14,6 +14,6 @@ export const site = {
     street: "Monatshausen 17a",
     city: "82327 Tutzing",
   },
-  area: "Starnberg, Pöcking, Berg, Tutzing, Gauting, Gilching, Herrsching und Umgebung",
-  tagline: "Zwischen Seen & München – Ihr Immobilienpartner vor Ort",
+  area: "Vom Fünfseenland bis nach München",
+  tagline: "Ihr persönlicher Ansprechpartner, weil Eigentum vertrauen braucht",
 };

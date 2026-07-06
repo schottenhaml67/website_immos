@@ -33,10 +33,10 @@ export default function Navbar() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 md:px-6 md:py-4">
         <Link href="/" className="flex flex-col leading-tight">
           <span className="font-display text-lg md:text-xl font-semibold text-gold-300">
-            Immobilienservice
+            Haus &amp; Wert
           </span>
           <span className="text-[10px] md:text-xs uppercase tracking-[0.2em] text-navy-200">
-            Starnberg &amp; Umgebung
+            Immobilienservice
           </span>
         </Link>
 

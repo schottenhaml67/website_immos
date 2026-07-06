@@ -272,7 +272,7 @@ export default function Home() {
             <FadeIn delay={120}>
               <div className="h-full rounded-2xl border-2 border-gold-400 bg-gradient-to-br from-navy-800 to-navy-900 p-8 shadow-xl">
                 <h3 className="font-display text-xl font-semibold text-gold-300">
-                  Eigentümer- &amp; Immobilienservice
+                  Haus &amp; Wert
                 </h3>
                 <ul className="mt-5 space-y-3">
                   {[
@@ -376,7 +376,7 @@ export default function Home() {
               <SectionHeading eyebrow="Über uns" title="Persönlich. Verlässlich. Vor Ort." />
               <div className="mt-6 space-y-4 text-lg leading-relaxed text-navy-600">
                 <p>
-                  Mit dem Eigentümer- &amp; Immobilienservice Starnberg unterstützen
+                  Mit Haus &amp; Wert unterstützen
                   wir Eigentümer bei allen organisatorischen Aufgaben rund um ihre
                   Immobilie.
                 </p>
